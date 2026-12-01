@@ -1,0 +1,30 @@
+# justmegaara
+
+A Claude Code plugin marketplace for the plugins and skills built by [JustMeGaaRa](https://github.com/JustMeGaaRa).
+
+## Install
+
+Add the marketplace once, then install any plugin from it:
+
+```shell
+claude plugin marketplace add JustMeGaaRa/marketplace
+claude plugin install <plugin>@justmegaara
+```
+
+## Update
+
+```shell
+claude plugin marketplace update justmegaara
+claude plugin update <plugin>@justmegaara
+```
+
+## Plugins
+
+No plugins yet.
+
+## Adding a plugin
+
+1. Add an entry to `.claude-plugin/marketplace.json`. A plugin can live in its own repository or in `plugins/<name>/` here.
+2. Leave `version` out of the entry. The plugin's `plugin.json` sets it, and installed copies update only when it changes.
+3. List the plugin under [Plugins](#plugins).
+4. Run `claude plugin validate .` before committing.
