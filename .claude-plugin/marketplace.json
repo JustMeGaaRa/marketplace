@@ -4,5 +4,16 @@
   "owner": {
     "name": "JustMeGaaRa"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "librarian",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/JustMeGaaRa/librarian-skills.git",
+        "path": "plugins/librarian"
+      },
+      "description": "Capture, recall and tidy notes in an Obsidian vault",
+      "category": "productivity"
+    }
+  ]
 }
