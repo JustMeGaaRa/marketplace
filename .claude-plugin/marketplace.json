@@ -14,6 +14,16 @@
       },
       "description": "Capture, recall and tidy notes in an Obsidian vault",
       "category": "productivity"
+    },
+    {
+      "name": "santas-workshop",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/JustMeGaaRa/claude-skills.git",
+        "path": "."
+      },
+      "description": "A set of helper skills and agents to help with day-to-day tasks",
+      "category": "productivity"
     }
   ]
 }
